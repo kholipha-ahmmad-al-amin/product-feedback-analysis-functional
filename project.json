@@ -1,0 +1,7 @@
+{
+  "name": "product-feedback-analysis-functional",
+  "title": "Product Feedback Analysis Functional",
+  "description": "Counts feedback themes and sentiment labels.",
+  "kind": "python",
+  "index": 83
+}
